@@ -19,16 +19,85 @@
         .pub-authors { color: #555; line-height: 1.5; }
         .pub-journal { color: #777; font-style: italic; }
         .pub-journal span { font-style: normal; font-weight: bold; color: #333; }
+
+        /* ===== 手机端适配：仅在小屏幕生效，PC 端样式不变 ===== */
+        @media (max-width: 768px) {
+            body {
+                display: block;
+            }
+
+            /* 左侧固定导航改为顶部横向可滚动导航 */
+            .nav-bar {
+                position: sticky;
+                top: 0;
+                z-index: 100;
+                width: 100%;
+                height: auto;
+                display: flex;
+                overflow-x: auto;
+                overflow-y: hidden;
+                border-right: none;
+                border-bottom: 1px solid #eaeaea;
+                background-color: #f8f9fa;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .nav-bar li {
+                flex: 0 0 auto;
+            }
+
+            .nav-bar li a {
+                padding: 12px 14px;
+                font-size: 14px;
+                white-space: nowrap;
+                border-bottom: none;
+                border-right: 1px solid #eaeaea;
+            }
+
+            /* 主内容区取消左侧留白，适配窄屏 */
+            .main-content {
+                margin-left: 0;
+                padding: 20px 16px;
+                max-width: 100%;
+                box-sizing: border-box;
+                font-size: 15px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            h2 {
+                margin-top: 30px;
+                font-size: 19px;
+            }
+
+            .pub-item {
+                padding-left: 30px;
+            }
+
+            .pub-title {
+                font-size: 15px;
+            }
+
+            /* 防止长作者名、期刊名撑破屏幕 */
+            .pub-title,
+            .pub-authors,
+            .pub-journal {
+                word-break: break-word;
+                overflow-wrap: anywhere;
+            }
+        }
     </style>
 </head>
 <body>
     <ul class="nav-bar">
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./publications.html" class="active">Publications</a></li>
-        <li><a href="./teaching.html">Teaching</a></li>
-        <li><a href="./patents.html">Patents</a></li>
-        <li><a href="./awards.html">Awards</a></li>
-        <li><a href="./contact.html">Contact</a></li>
+        <li><a href="./index.html">首页（Home）</a></li>
+        <li><a href="./publications.html" class="active">论文（Publications）</a></li>
+        <li><a href="./teaching.html">教学（Teaching）</a></li>
+        <li><a href="./patents.html">专利（Patents）</a></li>
+        <li><a href="./awards.html">获奖（Awards）</a></li>
+        <li><a href="./contact.html">联系（Contact）</a></li>
     </ul>
 
     <div class="main-content">
@@ -90,8 +159,7 @@
             <li class="pub-item"><div class="pub-title">A mini review on AI-driven thermal treatment of solid Waste: Emission control and process optimization</div><div class="pub-authors">Pang, Dongjie; Moliner, Cristina; Wang, Tao; Sun, Jin; Zhang, Xinyan; Pang, Yingping; Zhao, Xiqiang; Song, Zhanlong; Wang, Ziliang; <strong>Mao, Yanpeng</strong>; Wang, Wenlong</div><div class="pub-journal"><span>Green Energy and Resources</span>, 2025, 3(2).</div></li>
             <li class="pub-item"><div class="pub-title">Parametric study of the decomposition of methane for COx-free H2 and high valued carbon using Ni-based catalyst via machine-learning simulation</div><div class="pub-authors">Xue, Dinghao; Zhang, Pingyang; Lin, Yuanyuan; Wang, Wenshuo; Shi, Jiachang; Hu, Qiang; Lopez, Gartzen; Moliner, Cristina; Sun, Jin; Wang, Tao; Zhang, Xinyan; Pang, Yingping; Zhao, Xiqiang; <strong>Mao, Yanpeng</strong>; Song, Zhanlong; Wang, Ziliang; Wang, Wenlong</div><div class="pub-journal"><span>Green Energy and Resources</span>, 2025, 3(1).</div></li>
         </ul>
-
-        <h2>2024</h2>
+                <h2>2024</h2>
         <ul class="pub-list">
             <li class="pub-item"><div class="pub-title">Low-coordination transition metal sites on oxygen vacancy enriched strontium titanate-based perovskites enable highly selective photocatalytic CO2 reduction to CH4</div><div class="pub-authors">Gao, Yibo; Zhang, Miaomiao; Jin, Yang; Zhou, Meng; <strong>Mao, Yanpeng</strong>; Sun, Jian; Wang, Wenlong; Song, Zhanlong</div><div class="pub-journal"><span>Applied Catalysis B-Environment and Energy</span>, 2024, 341.</div></li>
             <li class="pub-item"><div class="pub-title">Construction of Dual Active Sites in Perovskite Oxide for Targeted Photocatalytic CO2 Reduction to CH4</div><div class="pub-authors">Gao, Yibo; Zhang, Miaomiao; Jin, Yang; <strong>Mao, Yanpeng</strong>; Wang, Wenlong; Song, Zhanlong</div><div class="pub-journal"><span>ACS Catalysis</span>, 2024, 14(14): 10746-10759.</div></li>
@@ -176,8 +244,7 @@
             <li class="pub-item"><div class="pub-title">Study on the exothermic characteristics of Fe2+/H2O2 homogeneous Fenton degradation of o-phenylenediamine wastewater</div><div class="pub-authors">Yan, Yuntao; Zhang, Ke; <strong>Mao, Yanpeng</strong>; Dong, Yong</div><div class="pub-journal"><span>Desalination and Water Treatment</span>, 2021, 228: 335-342.</div></li>
             <li class="pub-item"><div class="pub-title">Desorption of CO2, SO2, and NH3 in the vacuum evaporation of desulfurization wastewater</div><div class="pub-authors">Chen, Guifang; Sun, Xiaofei; Feng, Yunqi; Song, Zhanlong; Cui, Lin; <strong>Mao, Yanpeng</strong>; Ma, Chunyuan; Chen, Shouyan</div><div class="pub-journal"><span>Environmental Science and Pollution Research</span>, 2021, 28(6): 6664-6674.</div></li>
         </ul>
-
-        <h2>2020</h2>
+                <h2>2020</h2>
         <ul class="pub-list">
             <li class="pub-item"><div class="pub-title">Pretreatment of municipal solid waste incineration fly ash and preparation of solid waste source sulphoaluminate cementitious material</div><div class="pub-authors"><strong>Mao, Yanpeng</strong>; Wu, Han; Wang, Wenlong; Jia, Muhai; Che, Xinchun</div><div class="pub-journal"><span>Journal of Hazardous Materials</span>, 2020, 385.</div></li>
             <li class="pub-item"><div class="pub-title">Efficient generation of hydrogen by two-step thermochemical cycles: Successive thermal reduction and water splitting reactions using equal-power microwave irradiation and a high entropy material</div><div class="pub-authors">Gao, Yibo; <strong>Mao, Yanpeng</strong>; Song, Zhanlong; Zhao, Xiqiang; Sun, Jing; Wang, Wenlong; Chen, Guifang; Chen, Shouyan</div><div class="pub-journal"><span>Applied Energy</span>, 2020, 279.</div></li>

@@ -19,17 +19,86 @@
         .pub-authors { color: #555; line-height: 1.6; font-size: 15px; }
         .pub-journal { color: #777; font-style: italic; font-size: 15px; }
         .pub-journal span { font-style: normal; font-weight: bold; color: #333; }
+
+        /* ===== 手机端适配：仅在小屏幕生效，PC 端样式不变 ===== */
+        @media (max-width: 768px) {
+            body {
+                display: block;
+            }
+
+            /* 左侧固定导航改为顶部横向可滚动导航 */
+            .nav-bar {
+                position: sticky;
+                top: 0;
+                z-index: 100;
+                width: 100%;
+                height: auto;
+                display: flex;
+                overflow-x: auto;
+                overflow-y: hidden;
+                border-right: none;
+                border-bottom: 1px solid #eaeaea;
+                background-color: #f8f9fa;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .nav-bar li {
+                flex: 0 0 auto;
+            }
+
+            .nav-bar li a {
+                padding: 12px 14px;
+                font-size: 14px;
+                white-space: nowrap;
+                border-bottom: none;
+                border-right: 1px solid #eaeaea;
+            }
+
+            /* 主内容区取消左侧留白，适配窄屏 */
+            .main-content {
+                margin-left: 0;
+                padding: 20px 16px;
+                max-width: 100%;
+                box-sizing: border-box;
+                font-size: 15px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            h2 {
+                margin-top: 30px;
+                font-size: 20px;
+            }
+
+            .pub-item {
+                padding-left: 30px;
+            }
+
+            .pub-title {
+                font-size: 15px;
+            }
+
+            /* 防止专利号、作者等长串内容撑破屏幕 */
+            .pub-title,
+            .pub-authors,
+            .pub-journal {
+                word-break: break-word;
+                overflow-wrap: anywhere;
+            }
+        }
     </style>
 </head>
 <body>
 
     <ul class="nav-bar">
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./publications.html">Publications</a></li>
-        <li><a href="./teaching.html">Teaching</a></li>
-        <li><a href="./patents.html" class="active">Patents</a></li>
-        <li><a href="./awards.html">Awards</a></li>
-        <li><a href="./contact.html">Contact</a></li>
+        <li><a href="./index.html">首页（Home）</a></li>
+        <li><a href="./publications.html">论文（Publications）</a></li>
+        <li><a href="./teaching.html">教学（Teaching）</a></li>
+        <li><a href="./patents.html" class="active">专利（Patents）</a></li>
+        <li><a href="./awards.html">获奖（Awards）</a></li>
+        <li><a href="./contact.html">联系（Contact）</a></li>
     </ul>
 
     <div class="main-content">
@@ -61,8 +130,7 @@
             <li class="pub-item"><div class="pub-title">一种混凝土结构修补材料及修补砂浆的制备方法</div><div class="pub-authors">李敬伟, 侯祥山, 王文龙, 王旭江, 石文彬, 刘延慧, 胡芝娟, 毛岩鹏, 宋占龙</div><div class="pub-journal"><span>CN202510219331.2</span>, 2025.02.26, Invention Application, Shandong University.</div></li>
             <li class="pub-item"><div class="pub-title">一种甲烷裂解制备氢气和碳纳米管的三相装置及方法</div><div class="pub-authors">王子良, 史甲昌, 林园园, 王文硕, 王晓龙, 宋占龙, 王文龙, 孙静, 赵希强, 毛岩鹏</div><div class="pub-journal"><span>CN202510165781.8</span>, 2025.02.14, Invention Application, Shandong University.</div></li>
         </ul>
-
-        <h2>2024</h2>
+                <h2>2024</h2>
         <ul class="pub-list">
             <li class="pub-item"><div class="pub-title">基于双温一像测温的环形聚焦单模微波光热反应系统</div><div class="pub-authors">王琳玮, 谭龙, 侯宁宁, 邹晓鹏, 毛岩鹏</div><div class="pub-journal"><span>CN202423285311.5</span>, 2024.12.30, Utility Model (Granted), Yantai Northern Microwave Tech Co., Ltd.; Shandong University.</div></li>
             <li class="pub-item"><div class="pub-title">一种石油焦的资源化利用方法和系统</div><div class="pub-authors">周萍, 赵希强, 宋占龙, 王文龙, 孙静, 毛岩鹏</div><div class="pub-journal"><span>CN202411927753.7</span>, 2024.12.25, Invention (Granted), Shandong University.</div></li>
@@ -110,8 +178,7 @@
             <li class="pub-item"><div class="pub-title">利用钢渣微粉复配胶凝材料的仿石砖及制备方法和应用</div><div class="pub-authors">王旭江, 于目深, 李敬伟, 王文龙, 毛岩鹏, 宋占龙</div><div class="pub-journal"><span>CN202210196829.8</span>, 2022.03.01, Invention (Granted), Shandong University.</div></li>
             <li class="pub-item"><div class="pub-title">废磷酸铁锂缺陷修复并构筑三维多孔碳网的方法和应用</div><div class="pub-authors">孙静, 江镇宇, 王文龙, 贾平山, 宋占龙, 毛岩鹏, 赵希强</div><div class="pub-journal"><span>CN202210158761.4</span>, 2022.02.21, Invention (Granted), Shandong University.</div></li>
         </ul>
-
-        <h2>2021</h2>
+                <h2>2021</h2>
         <ul class="pub-list">
             <li class="pub-item"><div class="pub-title">两段式水泥窑多源固废耦合热解气化方法及其装置和应用</div><div class="pub-authors">毛岩鹏, 张嘉政, 王文龙, 宋占龙, 王旭江, 李敬伟</div><div class="pub-journal"><span>CN202111290034.5</span>, 2021.11.02, Invention (Granted), Shandong University.</div></li>
             <li class="pub-item"><div class="pub-title">一种微波热化学甲烷制合成气的方法与应用</div><div class="pub-authors">毛岩鹏, 张苗苗, 高一博, 王文龙, 宋占龙, 赵希强, 孙静</div><div class="pub-journal"><span>CN202111183229.X</span>, 2021.10.11, Invention (Granted), Shandong University.</div></li>

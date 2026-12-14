@@ -22,16 +22,77 @@
         .pub-authors { color: #555; line-height: 1.5; }
         .pub-journal { color: #777; font-style: italic; }
         .pub-journal span { font-style: normal; font-weight: bold; color: #333; }
+
+        /* ===== 手机端适配：仅在小屏幕生效，PC 端样式不变 ===== */
+        @media (max-width: 768px) {
+            body {
+                display: block;
+            }
+
+            /* 左侧固定导航改为顶部横向可滚动导航 */
+            .nav-bar {
+                position: sticky;
+                top: 0;
+                z-index: 100;
+                width: 100%;
+                height: auto;
+                display: flex;
+                overflow-x: auto;
+                overflow-y: hidden;
+                border-right: none;
+                border-bottom: 1px solid #eaeaea;
+                background-color: #f8f9fa;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .nav-bar li {
+                flex: 0 0 auto;
+            }
+
+            .nav-bar li a {
+                padding: 12px 14px;
+                font-size: 14px;
+                white-space: nowrap;
+                border-bottom: none;
+                border-right: 1px solid #eaeaea;
+            }
+
+            /* 主内容区取消左侧留白，适配窄屏 */
+            .main-content {
+                margin-left: 0;
+                padding: 20px 16px;
+                max-width: 100%;
+                box-sizing: border-box;
+                font-size: 15px;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            h2 {
+                margin-top: 30px;
+                font-size: 18px;
+            }
+
+            .pub-item {
+                padding-left: 30px;
+            }
+
+            .pub-title {
+                font-size: 15px;
+            }
+        }
     </style>
 </head>
 <body>
     <ul class="nav-bar">
-        <li><a href="./index.html">Home</a></li>
-        <li><a href="./publications.html">Publications</a></li>
-        <li><a href="./teaching.html">Teaching</a></li>
-        <li><a href="./patents.html">Patents</a></li>
-        <li><a href="./awards.html" class="active">Awards</a></li>
-        <li><a href="./contact.html">Contact</a></li>
+        <li><a href="./index.html">首页（Home）</a></li>
+        <li><a href="./publications.html">论文（Publications）</a></li>
+        <li><a href="./teaching.html">教学（Teaching）</a></li>
+        <li><a href="./patents.html">专利（Patents）</a></li>
+        <li><a href="./awards.html" class="active">获奖（Awards）</a></li>
+        <li><a href="./contact.html">联系（Contact）</a></li>
     </ul>
 
     <div class="main-content">

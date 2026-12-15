@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products & Technologies - Yanpeng Mao</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    display: flex; margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #333; background: #fff;
+}
+.nav-bar {
+    list-style: none; padding: 0; margin: 0; width: 220px;
+    background: #f8f9fa; position: fixed; height: 100vh;
+    overflow-y: auto; border-right: 1px solid #eaeaea;
+}
+.nav-bar li a {
+    display: block; padding: 15px 20px; font-size: 16px;
+    text-decoration: none; color: #444; border-bottom: 1px solid #eaeaea;
+    transition: background .2s;
+}
+.nav-bar li a:hover, .nav-bar li a.active {
+    background: #e2e6ea; font-weight: bold; color: #000;
+}
+.main-content {
+    margin-left: 220px; padding: 40px; flex: 1;
+    max-width: 1120px; font-size: 16px;
+}
+h1 { color: #222; border-bottom: 2px solid #eee; padding-bottom: 12px; margin: 0 0 24px; }
+h2 { color: #0366d6; margin-top: 42px; border-bottom: 1px dashed #ccc; padding-bottom: 8px; font-size: 22px; }
+h3 { color: #333; margin: 28px 0 14px; font-size: 18px; }
+p { line-height: 1.8; color: #444; text-align: justify; }
+.intro { margin-bottom: 22px; }
+.notice { color: #666; font-size: 14px; background: #f8f9fa; border-left: 3px solid #adb5bd; padding: 12px 16px; line-height: 1.7; }
+.product-list {
+    list-style: none; padding: 0; margin: 16px 0 24px;
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;
+}
+.product-item {
+    padding: 18px 20px; background: #f8f9fa;
+    border-left: 4px solid #0366d6; border-radius: 4px;
+    min-width: 0;
+}
+.product-name { font-weight: 700; color: #222; font-size: 17px; margin-bottom: 8px; line-height: 1.5; }
+.product-desc { color: #555; line-height: 1.75; font-size: 14px; }
+.product-tags { margin-top: 11px; }
+.tag {
+    display: inline-block; padding: 3px 9px; margin: 0 5px 5px 0;
+    font-size: 12px; color: #0366d6; background: #e8f0fb; border-radius: 12px;
+}
+.spec { margin-top: 9px; color: #333; font-size: 13px; line-height: 1.7; }
+.spec strong { color: #222; }
+ul.detail-list { padding-left: 20px; color: #555; line-height: 1.8; }
+a { color: #0366d6; }
+@media (max-width: 768px) {
+    body { display: block; }
+    .nav-bar {
+        position: sticky; top: 0; z-index: 100; width: 100%; height: auto;
+        display: flex; overflow-x: auto; overflow-y: hidden;
+        border-right: 0; border-bottom: 1px solid #eaeaea;
+        -webkit-overflow-scrolling: touch;
+    }
+    .nav-bar li { flex: 0 0 auto; }
+    .nav-bar li a {
+        padding: 12px 14px; font-size: 14px; white-space: nowrap;
+        border-bottom: 0; border-right: 1px solid #eaeaea;
+    }
+    .main-content { margin-left: 0; padding: 22px 16px; max-width: 100%; font-size: 15px; }
+    h1 { font-size: 1.7em; margin-bottom: 20px; }
+    h2 { margin-top: 32px; font-size: 20px; }
+    h3 { margin-top: 24px; font-size: 17px; }
+    p { text-align: left; }
+    .product-list { grid-template-columns: 1fr; gap: 12px; }
+    .product-item { padding: 16px; }
+}
+</style>
+</head>
+<body>
+<ul class="nav-bar">
+    <li><a href="./index.html">首页（Home）</a></li>
+    <li><a href="./publications.html">论文（Publications）</a></li>
+    <li><a href="./teaching.html">教学（Teaching）</a></li>
+    <li><a href="./patents.html">专利（Patents）</a></li>
+    <li><a href="./awards.html">获奖（Awards）</a></li>
+    <li><a href="./products.html" class="active">产品与技术（Products）</a></li>
+    <li><a href="./contact.html">联系（Contact）</a></li>
+</ul>
+
+<main class="main-content">
+    <h1>Products & Technologies（产品与技术）</h1>
+    <p class="intro">
+        本页面根据团队公开学术报告及技术开发与应用资料整理，集中展示微波驱动物理化学过程、微波装备开发，以及有机固废和无机固废资源化利用方面的代表性技术与工程应用。内容涵盖基础研究、工艺开发、中试装备和产业化示范。
+    </p>
+    <p class="notice">
+        说明：以下条目按资料中的研究方向和装备系列归纳。“技术研发”与“工业应用”分别标示；页面不将所有研究成果表述为已商品化产品。后续可根据实际对外发布需求补充产品照片、技术参数、合作案例及联系方式。
+    </p>
+
+    <h2>一、微波技术与装备（Microwave Technologies & Equipment）</h2>
+    <p>围绕微波诱导高能位点、热—光—电—等离子体多效应耦合及靶向用能机制，开展微波装备、配套工艺和工业应用技术开发。</p>
+
+    <h3>1. 微波装备系列</h3>
+    <ul class="product-list">
+        <li class="product-item">
+            <div class="product-name">Red-microwave 系列</div>
+            <div class="product-desc">资料列出的装备包括微波化学反应仪、微波回旋聚能反应仪和真空式微波处理器，面向微波驱动化学反应及物料处理等应用。</div>
+            <div class="product-tags"><span class="tag">微波化学反应</span><span class="tag">聚能反应</span><span class="tag">真空处理</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">White-microwave 系列</div>
+            <div class="product-desc">资料列出的装备包括微波制氢反应器、微波高温灰化炉和微波烧结炉，面向能源转化、高温处理及材料制备等应用。</div>
+            <div class="product-tags"><span class="tag">制氢</span><span class="tag">高温灰化</span><span class="tag">烧结</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">Microwave-plasma 系列</div>
+            <div class="product-desc">资料列出的装备包括微波等离子清洗机、微波等离子真空镀膜机和微波等离子气相沉积炉，利用微波等离子体与材料表面的相互作用开展表面处理和薄膜制备。</div>
+            <div class="product-tags"><span class="tag">等离子清洗</span><span class="tag">真空镀膜</span><span class="tag">气相沉积</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">微波干燥与灰化装备</div>
+            <div class="product-desc">开展微波干燥隧道窑、微波灰化炉等装备开发。报告中的低阶煤微波干燥中试采用隧道式单管三单元设备。</div>
+            <div class="spec"><strong>报告所列中试参数：</strong>60 kW、915 MHz；功率20/40/60 kW可调；处理量500 kg/h；产品含水率5–10%。</div>
+            <div class="product-tags"><span class="tag">微波干燥</span><span class="tag">低阶煤</span><span class="tag">中试装备</span></div>
+        </li>
+    </ul>
+
+    <h3>2. 微波驱动的能源转化与催化技术</h3>
+    <ul class="product-list">
+        <li class="product-item">
+            <div class="product-name">微波驱动两步热化学水分解制氢</div>
+            <div class="product-desc">利用微波触发高熵氧化物低温热还原，并结合水蒸气氧化步骤实现制氢。资料报告热还原温度约600℃，微波热还原过程约需4–6 min。</div>
+            <div class="product-tags"><span class="tag">微波制氢</span><span class="tag">高熵氧化物</span><span class="tag">热化学循环</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">微波强化 CH₄–CO₂ 重整制合成气</div>
+            <div class="product-desc">采用铁基及廉价碳材料等催化体系，利用微波场中的放电热点和等离子体效应强化重整反应；资料还展示了Ni-La/AC催化剂体系及其反应性能研究。</div>
+            <div class="product-tags"><span class="tag">甲烷干重整</span><span class="tag">非贵金属催化</span><span class="tag">合成气</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">微波等离子体材料表面改性</div>
+            <div class="product-desc">利用微波等离子体中的自由粒子和高能电子作用于材料表面，调节表面能及亲水性、粘结性等性质。资料涉及固体粉末、树脂、金刚石薄膜、玻璃纤维等应用方向。</div>
+            <div class="product-tags"><span class="tag">表面改性</span><span class="tag">等离子体</span><span class="tag">材料处理</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">微波生物质烘焙热解与半焦催化重整</div>
+            <div class="product-desc">开展生物质烘焙、热解及微波诱导半焦催化CO₂–CH₄重整研究，探索生物质转化与合成气制备的耦合路径。</div>
+            <div class="product-tags"><span class="tag">生物质热解</span><span class="tag">半焦催化</span><span class="tag">资源转化</span></div>
+        </li>
+    </ul>
+
+    <h3>3. 微波材料制备与污染治理技术</h3>
+    <ul class="product-list">
+        <li class="product-item">
+            <div class="product-name">微波水热合成沸石及多孔材料</div>
+            <div class="product-desc">通过碱熔—微波水热技术促进铝硅酸盐溶解和前驱体凝胶形成，资料报告合成时间可缩短至约1 h；相关研究包括垃圾焚烧飞灰基NaP1沸石。</div>
+            <div class="product-tags"><span class="tag">微波水热</span><span class="tag">NaP1沸石</span><span class="tag">吸附材料</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">微波放电制备碳包覆金属纳米材料</div>
+            <div class="product-desc">利用金属放电产生的脉冲式高热冲击，制备石墨化碳层包覆的金属纳米颗粒，并开展核壳结构材料及其吸波性能研究。</div>
+            <div class="product-tags"><span class="tag">微波放电</span><span class="tag">核壳结构</span><span class="tag">功能材料</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">微波诱导放电降解 VOCs 与焦油</div>
+            <div class="product-desc">将微波诱导放电用于焦油和挥发性有机物（VOCs）的裂解与催化转化。报告列出的相关研究结果包括转化效率超过98%；微波等离子体处理顽固焦油的处理效果超过96%。</div>
+            <div class="product-tags"><span class="tag">VOCs治理</span><span class="tag">焦油处理</span><span class="tag">微波等离子体</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">有机废水微波高级氧化技术</div>
+            <div class="product-desc">开发微波诱导高能位点异相高级氧化及微波辅助湿式氧化技术，用于难降解有机废水处理。资料中的DMP处理研究报告，在特定实验条件下反应5 min，降解率可达90%以上。</div>
+            <div class="product-tags"><span class="tag">高级氧化</span><span class="tag">难降解废水</span><span class="tag">催化处理</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">微波辅助废旧锂电池材料再生</div>
+            <div class="product-desc">采用微波水热再锂化修复废旧磷酸铁锂材料中的锂空位和铁反位缺陷。资料报告的优化条件为150℃、60 min，并展示了容量及循环性能改善结果。</div>
+            <div class="product-tags"><span class="tag">废旧电池</span><span class="tag">磷酸铁锂</span><span class="tag">再生修复</span></div>
+        </li>
+    </ul>
+
+    <h2>二、固废资源化技术与产业化（Solid Waste Recycling & Industrialization）</h2>
+    <p>围绕有机固废材料化、有机固废能源化和无机固废材料化，开展工艺开发、装备研制、中试验证及工业应用。</p>
+
+    <h3>1. 有机固废材料化</h3>
+    <ul class="product-list">
+        <li class="product-item">
+            <div class="product-name">生物质衍生碳量子点与荧光检测材料</div>
+            <div class="product-desc">以中药残渣、发酵菌渣等为原料制备掺杂碳纳米点/碳量子点，并构建荧光检测材料，研究对象包括呋喃唑酮、Cr(Ⅵ)及四环素类抗生素。</div>
+            <div class="product-tags"><span class="tag">中药残渣</span><span class="tag">碳量子点</span><span class="tag">污染物检测</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">污泥协同热解铁碳材料</div>
+            <div class="product-desc">采用高铁污泥与氨糖污泥协同热解制备铁—碳材料，利用铁组分促进碳层形成和孔隙结构演化。资料报告所得生物炭比表面积达到85.361 m²/g。</div>
+            <div class="product-tags"><span class="tag">污泥资源化</span><span class="tag">铁碳材料</span><span class="tag">协同热解</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">废风机叶片低温热解与纤维回收</div>
+            <div class="product-desc">开展风机叶片溶胀辅助低温热解技术开发，回收玻璃纤维并利用热解过程处理树脂基体；资料报告膨胀型叶片纤维拉伸强度较原始型提高27.5%。</div>
+            <div class="product-tags"><span class="tag">风机叶片</span><span class="tag">纤维回收</span><span class="tag">低温热解</span></div>
+        </li>
+    </ul>
+
+    <h3>2. 有机固废能源化</h3>
+    <ul class="product-list">
+        <li class="product-item">
+            <div class="product-name">污泥干化与两段式热解气化预处理</div>
+            <div class="product-desc">利用混合熔盐或氧化钙储热进行污泥干化，并通过两段式窑炉进行气化预处理，为后续水泥窑协同处置提供工艺路径。</div>
+            <div class="product-tags"><span class="tag">污泥干化</span><span class="tag">热解气化</span><span class="tag">水泥窑协同处置</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">多源有机固废水泥窑燃料替代技术</div>
+            <div class="product-desc">对多源有机固废进行热特性分析、热解气化和定向转化，制备替代燃料（RDF），并在水泥窑端进行靶向投加，实现燃料替代。</div>
+            <div class="product-tags"><span class="tag">RDF替代燃料</span><span class="tag">水泥窑</span><span class="tag">节能降碳</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">含油污泥微波破乳与资源化</div>
+            <div class="product-desc">利用微波热效应与非热效应强化油水分离。资料报告相较传统加热，破乳效率提高20%–30%，破乳温度降低40℃以上，破乳时间缩短约95%。</div>
+            <div class="product-tags"><span class="tag">含油污泥</span><span class="tag">微波破乳</span><span class="tag">油水分离</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">废塑料微波催化裂解制氢与碳纳米管</div>
+            <div class="product-desc">利用微波选择性加热铁基催化剂促进塑料C–H键裂解，开展氢气与碳纳米管联产研究。</div>
+            <div class="product-tags"><span class="tag">废塑料</span><span class="tag">制氢</span><span class="tag">碳纳米管</span></div>
+        </li>
+    </ul>
+
+    <h3>3. 无机固废材料化</h3>
+    <ul class="product-list">
+        <li class="product-item">
+            <div class="product-name">垃圾焚烧飞灰基硫铝酸盐胶凝材料</div>
+            <div class="product-desc">通过飞灰预处理和多源固废协同配伍制备硫铝酸盐胶凝材料。资料报告预处理飞灰作为主要原料时掺量可达35%，并具有重金属固化能力。</div>
+            <div class="product-tags"><span class="tag">垃圾焚烧飞灰</span><span class="tag">胶凝材料</span><span class="tag">重金属固化</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">飞灰基 NaP1 沸石吸附材料</div>
+            <div class="product-desc">以硅基固废协同垃圾焚烧飞灰制备NaP1沸石。资料报告材料对Cu(II)在2 min内去除率为57.6%，60 min内超过90%，并具有循环再生性能。</div>
+            <div class="product-tags"><span class="tag">飞灰资源化</span><span class="tag">NaP1沸石</span><span class="tag">重金属吸附</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">全固废源建筑3D打印材料</div>
+            <div class="product-desc">以垃圾焚烧飞灰、脱硫石膏、铝灰等为原料，通过外加剂、骨料和纤维调控材料流动性、凝结时间及强度，开发建筑3D打印材料和构件。</div>
+            <div class="product-tags"><span class="tag">全固废利用</span><span class="tag">硫铝酸盐</span><span class="tag">建筑3D打印</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">高盐废水协同制备 α-半水石膏</div>
+            <div class="product-desc">利用高盐废水体系调控脱硫石膏、磷石膏脱水过程，制备高强α-半水石膏。资料报告特定配方下1天抗压强度达到40.5 MPa。</div>
+            <div class="product-tags"><span class="tag">脱硫石膏</span><span class="tag">磷石膏</span><span class="tag">高盐废水利用</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">氰化尾渣衍生硅源与二氧化硅气凝胶</div>
+            <div class="product-desc">从氰化尾渣中提取硅源并制备疏水性二氧化硅气凝胶。资料报告气凝胶比表面积为585.42 m²/g，水接触角为136°。</div>
+            <div class="product-tags"><span class="tag">氰化尾渣</span><span class="tag">硅资源回收</span><span class="tag">气凝胶</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">钢渣低温矿化与生态改善材料</div>
+            <div class="product-desc">研究钢渣在低温海水环境中的碳化矿化，并耦合膨润土调控矿化产物。资料报告2 h内CO₂固定量达到125.65 g/kg，同时研究其污染物降解和重金属吸附能力。</div>
+            <div class="product-tags"><span class="tag">钢渣</span><span class="tag">CO₂矿化</span><span class="tag">生态改善</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">废弃石粉制备球霰石</div>
+            <div class="product-desc">通过调节浸取和反应条件，从废弃石粉制备球霰石，并探索其作为负载材料和载体的应用。</div>
+            <div class="product-tags"><span class="tag">废弃石粉</span><span class="tag">球霰石</span><span class="tag">矿物资源化</span></div>
+        </li>
+    </ul>
+
+    <h3>4. 工业应用与产业化案例</h3>
+    <ul class="product-list">
+        <li class="product-item">
+            <div class="product-name">水泥窑燃料替代关键技术与装备</div>
+            <div class="product-desc">已在山东淄博完成5万吨示范工程建设，并入选山东2023年绿色低碳技术目录；资料称该技术已在山东、辽宁、湖南等地数十项工程中应用。</div>
+            <div class="product-tags"><span class="tag">示范工程</span><span class="tag">燃料替代</span><span class="tag">工程应用</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">固废基建筑3D打印技术</div>
+            <div class="product-desc">开展能源行业固废基建筑3D打印材料、构件及装备应用，资料列出的合作企业包括山东中岩、山东栋源建筑节能科技有限公司。</div>
+            <div class="product-tags"><span class="tag">建筑材料</span><span class="tag">3D打印</span><span class="tag">产学研合作</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">脱硫石膏资源化与高强石膏生产</div>
+            <div class="product-desc">资料介绍山东岩固石膏有限公司30万吨/年高强石膏项目，采用智慧化、自动化生产线，年消纳固废30万吨。</div>
+            <div class="product-tags"><span class="tag">脱硫石膏</span><span class="tag">高强石膏</span><span class="tag">规模化生产</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">废弃石粉产业化利用</div>
+            <div class="product-desc">资料介绍山东中岩重科新材料科技有限公司年处理4万吨废弃石粉末产业化项目，已建立中试线，球霰石检测指标达到应用要求。</div>
+            <div class="product-tags"><span class="tag">石粉资源化</span><span class="tag">球霰石</span><span class="tag">中试线</span></div>
+        </li>
+        <li class="product-item">
+            <div class="product-name">风电叶片回收成套装备</div>
+            <div class="product-desc">开发风电叶片智能切割、破碎分选及热解成套设备，通过树脂热解产生的可燃气体进行闭路循环利用，并回收纤维用于再生利用。</div>
+            <div class="product-tags"><span class="tag">风电叶片</span><span class="tag">智能切割</span><span class="tag">纤维再生</span></div>
+        </li>
+    </ul>
+
+    <h2>合作与技术转化</h2>
+    <p>根据固废资源化资料，合作方式包括成熟技术转让或许可生产、面向行业需求的联合开发，以及研发与孵化平台共建。微波技术方向可围绕装备开发、配套工艺和工业应用示范开展合作。</p>
+    <p>如需了解具体技术参数、工艺适用条件或合作事项，请通过 <a href="./contact.html">Contact</a> 页面联系。</p>
+</main>
+</body>
+</html>
